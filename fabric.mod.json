@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "chatrace",
+  "version": "1.0.0",
+  "name": "Chat Race",
+  "environment": "client",
+  "entrypoints": { "client": ["race.Race"] },
+  "depends": { "minecraft": "26.3", "fabric-api": "*", "java": ">=25" }
+}
